@@ -2,7 +2,6 @@
 # Da Roça
 ##### Página Wiki para o projeto desenvolvido na disciplina de Projetão 2020.1
 ##### Universidade Federal do Agreste de Pernambuco
----
 ## Descrição do problema
 O contexto da pandemia do Covid-19 realçou as dificuldades de consumidores em
 encontrar produtos agropecuários online, ou seja, fora das feiras ou supermercados e a
@@ -11,11 +10,9 @@ familiar tem poucos espaços para escoar seus produtos e uma consequência disso
 desperdício de alimentos, afetando diretamente a renda do produtor, além disso, as
 empresas e consumidores têm poucas informações sobre eles, limitando ainda mais o fluxo
 de mercado e a renda.
----
 ## Equipe
 - [Amanda Colatino](https://github.com/amandacl)
 - [Íris Viana](https://github.com/irisviana)
 - [Matheus Noronha](https://github.com/matheusnoronha)
 - [Raquel Vieira](https://github.com/RaquelVieiraa)
 - [Vinícius Santos](https://github.com/vinesnts)
----
