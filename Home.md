@@ -16,3 +16,4 @@ de mercado e a renda.
 - [Matheus Noronha](https://github.com/matheusnoronha)
 - [Raquel Vieira](https://github.com/RaquelVieiraa)
 - [Vinícius Santos](https://github.com/vinesnts)
+## [Negócio](https://github.com/irisviana/Da_Roca/wiki/Negócio)
