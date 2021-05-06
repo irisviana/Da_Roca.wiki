@@ -12,12 +12,12 @@ a entrega deles. Já os clientes dos produtos poderão acessar a vitrine de prod
 por produtos, realizar a compra e aguardar receber sem sair de casa.
 
 ## Apresentação do projeto
-- [Pitch](https://youtu.be/dcxG6LcC0sg)
-- [Canvas](https://youtu.be/uRG62KrLqtY)
-- [Matriz de avaliação de valor](https://youtu.be/_WP1t1GGALA)
-- [Protótipos (Apresentação)](https://youtu.be/ruBM-W7_bNA)
-- [User stories e testes de aceitação (Apresentação)](https://youtu.be/pqtnM17ys8s)
-- [Modelo ER](https://youtu.be/wqRGq9C0-x0)
+- [Pitch (Vídeo)](https://youtu.be/dcxG6LcC0sg)
+- [Canvas (Vídeo)](https://youtu.be/uRG62KrLqtY)
+- [Matriz de avaliação de valor (Vídeo)](https://youtu.be/_WP1t1GGALA)
+- [Protótipos (Vídeo)](https://youtu.be/ruBM-W7_bNA)
+- [User stories e testes de aceitação (Vídeo)](https://youtu.be/pqtnM17ys8s)
+- [Modelo ER (Vídeo)](https://youtu.be/wqRGq9C0-x0)
 
 ## Documentos
 - Protótipos (PDF)
