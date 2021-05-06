@@ -32,7 +32,6 @@ por produtos, realizar a compra e aguardar receber sem sair de casa.
 - [Matheus Noronha](https://github.com/matheusnoronha)
 - [Raquel Vieira](https://github.com/RaquelVieiraa)
 - [Vinícius Santos](https://github.com/vinesnts)
-## [Negócio](https://github.com/irisviana/Da_Roca/wiki/Negócio)
 
 ## Dúvidas sobre o produto
 - O produto pressupõe acesso à internet. Será que esse acesso é fácil/satisfatório para a maioria dos produtores agropecuários? **Durante pesquisas com produtores e associações da região, a maioria deles afirmaram que têm acesso a internet, mesmo que seja por meio de dados móveis (2g, 3g ou 4g)**
@@ -41,7 +40,6 @@ por produtos, realizar a compra e aguardar receber sem sair de casa.
 - Alguns clientes ficam temerosos quanto à qualidade dos produtos, uma vez que presencialmente é possível escolher com cuidado o que se deseja e no comércio eletrônico a escolha é feita pelo produtor. Essa não seria uma ameaça à viabilidade do negócio? Como lidar com isso? **A plataforma contará com recurso de avaliação do produto, para que dessa forma os consumidores possam avaliar a qualidade do produto recebido. É de responsabilidade do próprio produtor oferecer produtos de qualidade ao cliente.** 
 
 > Projeto desenvolvido na disciplina de Projetão 2020.1
-
 > Universidade Federal do Agreste de Pernambuco
 
 ![Rodapé do Da Roça](https://github.com/irisviana/Da_Roca/blob/main/artefatos/wiki-footer.png)
