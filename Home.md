@@ -17,6 +17,7 @@ por produtos, realizar a compra e aguardar receber sem sair de casa.
 - [Matriz de avaliação de valor](https://youtu.be/_WP1t1GGALA)
 - [Protótipos (Apresentação)](https://youtu.be/ruBM-W7_bNA)
 - [User stories e testes de aceitação (Apresentação)](https://youtu.be/pqtnM17ys8s)
+- [Modelo ER](https://youtu.be/wqRGq9C0-x0)
 
 ## Documentos
 - Protótipos (PDF)
@@ -25,6 +26,7 @@ por produtos, realizar a compra e aguardar receber sem sair de casa.
   - [Administrador](https://github.com/irisviana/Da_Roca/blob/main/artefatos/Prototipo-Admin.pdf)
 - [User stories e testes de aceitação (PivotalTracker)](https://www.pivotaltracker.com/n/projects/2496106)
 - [Matriz de avaliação de valor](https://github.com/irisviana/Da_Roca/blob/main/artefatos/Matriz-DaRoca.png)
+- [Modelo ER](https://github.com/irisviana/Da_Roca/blob/main/artefatos/MER-DaRoca.pdf)
 
 ## Equipe
 - [Amanda Colatino](https://github.com/amandacl)
