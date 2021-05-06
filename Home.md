@@ -23,8 +23,8 @@ por produtos, realizar a compra e aguardar receber sem sair de casa.
   - [Cliente](https://github.com/irisviana/Da_Roca/blob/main/artefatos/Prototipo-Cliente.pdf)
   - [Produtor](https://github.com/irisviana/Da_Roca/blob/main/artefatos/Prototipo-Produtor.pdf)
   - [Administrador](https://github.com/irisviana/Da_Roca/blob/main/artefatos/Prototipo-Admin.pdf)
-  - [User stories e testes de aceitação (PivotalTracker)](https://www.pivotaltracker.com/n/projects/2496106)
-  - [Matriz de avaliação de valor](https://github.com/irisviana/Da_Roca/blob/main/artefatos/Matriz-DaRoca.png)
+- [User stories e testes de aceitação (PivotalTracker)](https://www.pivotaltracker.com/n/projects/2496106)
+- [Matriz de avaliação de valor](https://github.com/irisviana/Da_Roca/blob/main/artefatos/Matriz-DaRoca.png)
 
 ## Equipe
 - [Amanda Colatino](https://github.com/amandacl)
@@ -40,6 +40,6 @@ por produtos, realizar a compra e aguardar receber sem sair de casa.
 - O produto pressupõe que a entrega é de responsabilidade do produtor. Mas será que a maioria dos pequenos produtores agropecuários dispõe de recursos para isso? **Ainda durante pesquisas com produtores e associações da região, descobrimos que a maioria dos produtores tem disponibilidade para realizar entrega pelo menos uma vez por semana**
 - Alguns clientes ficam temerosos quanto à qualidade dos produtos, uma vez que presencialmente é possível escolher com cuidado o que se deseja e no comércio eletrônico a escolha é feita pelo produtor. Essa não seria uma ameaça à viabilidade do negócio? Como lidar com isso? **A plataforma contará com recurso de avaliação do produto, para que dessa forma os consumidores possam avaliar a qualidade do produto recebido. É de responsabilidade do próprio produtor oferecer produtos de qualidade ao cliente.** 
 
-##### Projeto desenvolvido na disciplina de Projetão 2020.1
-##### Universidade Federal do Agreste de Pernambuco
+> Projeto desenvolvido na disciplina de Projetão 2020.1
+> Universidade Federal do Agreste de Pernambuco
 ![Rodapé do Da Roça](https://github.com/irisviana/Da_Roca/blob/main/artefatos/wiki-footer.png)
