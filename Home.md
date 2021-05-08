@@ -18,6 +18,9 @@ por produtos, realizar a compra e aguardar receber sem sair de casa.
 - [Protótipos (Vídeo)](https://youtu.be/ruBM-W7_bNA)
 - [User stories e testes de aceitação (Vídeo)](https://youtu.be/pqtnM17ys8s)
 - [Modelo ER (Vídeo)](https://youtu.be/wqRGq9C0-x0)
+- [Diagrama de Implantação (Vídeo)](https://youtu.be/z83ZeOPRal4)
+- [Diagrama de Classes (Vídeo)](https://youtu.be/zAi-v-TOa2A)
+- [Tabela de Riscos (Vídeo)](https://youtu.be/L5NBfL4TJ2Q)
 
 ## Documentos
 - Protótipos (PDF)
@@ -27,6 +30,9 @@ por produtos, realizar a compra e aguardar receber sem sair de casa.
 - [User stories e testes de aceitação (PivotalTracker)](https://www.pivotaltracker.com/n/projects/2496106)
 - [Matriz de avaliação de valor](https://github.com/irisviana/Da_Roca/blob/main/artefatos/Matriz-DaRoca.png)
 - [Modelo ER](https://github.com/irisviana/Da_Roca/blob/main/artefatos/MER-DaRoca.pdf)
+- [Diagrama de Implantação](https://github.com/irisviana/Da_Roca/blob/main/artefatos/DiagramaImplantacao%20-%20DaRoca.pdf)
+- [Diagrama de Classes](https://github.com/irisviana/Da_Roca/blob/main/artefatos/DiagramaClasses%20-%20DaRoca.pdf)
+- [Tabela de Riscos](https://github.com/irisviana/Da_Roca/blob/main/artefatos/TabelaRiscos%20-%20DaRoca.pdf)
 
 ## Equipe
 - [Amanda Colatino](https://github.com/amandacl)
