@@ -21,6 +21,7 @@ por produtos, realizar a compra e aguardar receber sem sair de casa.
 - [Diagrama de Implantação (Vídeo)](https://youtu.be/z83ZeOPRal4)
 - [Diagrama de Classes (Vídeo)](https://youtu.be/zAi-v-TOa2A)
 - [Tabela de Riscos (Vídeo)](https://youtu.be/L5NBfL4TJ2Q)
+- [Métricas de Produtividade (Vídeo)](https://youtu.be/JtN0vMEuwNY)
 
 ## Documentos
 - Protótipos (PDF)
@@ -33,6 +34,7 @@ por produtos, realizar a compra e aguardar receber sem sair de casa.
 - [Diagrama de Implantação](https://github.com/irisviana/Da_Roca/blob/main/artefatos/DiagramaImplantacao%20-%20DaRoca.pdf)
 - [Diagrama de Classes](https://github.com/irisviana/Da_Roca/blob/main/artefatos/DiagramaClasses%20-%20DaRoca.pdf)
 - [Tabela de Riscos](https://github.com/irisviana/Da_Roca/blob/main/artefatos/TabelaRiscos%20-%20DaRoca.pdf)
+- [Métricas de Produtividade](https://github.com/irisviana/Da_Roca/blob/main/artefatos/Metricas%20(Apresentacao)%20-%20DaRoca.pdf)
 
 ## Equipe
 - [Amanda Colatino](https://github.com/amandacl)
