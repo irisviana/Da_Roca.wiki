@@ -10,32 +10,36 @@ Uma plataforma fácil e intuitiva de usar até para os mais leigos, onde os prod
 poderão comercializar seus produtos, recebendo pedidos de clientes da região e realizando 
 a entrega deles. Já os clientes dos produtos poderão acessar a vitrine de produtos disponíveis, pesquisar
 por produtos, realizar a compra e aguardar receber sem sair de casa.
-
-## Apresentação do projeto
-- [Pitch (Vídeo)](https://youtu.be/dcxG6LcC0sg)
-- [Canvas (Vídeo)](https://youtu.be/uRG62KrLqtY)
-- [Matriz de avaliação de valor (Vídeo)](https://youtu.be/_WP1t1GGALA)
-- [Protótipos (Vídeo)](https://youtu.be/ruBM-W7_bNA)
-- [User stories e testes de aceitação (Vídeo)](https://youtu.be/pqtnM17ys8s)
-- [Modelo ER (Vídeo)](https://youtu.be/wqRGq9C0-x0)
-- [Diagrama de Implantação (Vídeo)](https://youtu.be/z83ZeOPRal4)
-- [Diagrama de Classes (Vídeo)](https://youtu.be/zAi-v-TOa2A)
-- [Tabela de Riscos (Vídeo)](https://youtu.be/L5NBfL4TJ2Q)
-- [Métricas de Produtividade (Vídeo)](https://youtu.be/JtN0vMEuwNY)
-
 ## Documentos
+- Arquitetura
+  - [Modelo ER](https://github.com/irisviana/Da_Roca/blob/main/artefatos/MER-DaRoca.pdf)
+  - [Diagrama de Classes](https://github.com/irisviana/Da_Roca/blob/main/artefatos/DiagramaClasses%20-%20DaRoca.pdf)
+  - [Diagrama de Implantação](https://github.com/irisviana/Da_Roca/blob/main/artefatos/DiagramaImplantacao%20-%20DaRoca.pdf)
 - Protótipos (PDF)
   - [Cliente](https://github.com/irisviana/Da_Roca/blob/main/artefatos/Prototipo-Cliente.pdf)
   - [Produtor](https://github.com/irisviana/Da_Roca/blob/main/artefatos/Prototipo-Produtor.pdf)
   - [Administrador](https://github.com/irisviana/Da_Roca/blob/main/artefatos/Prototipo-Admin.pdf)
-- [User stories e testes de aceitação (PivotalTracker)](https://www.pivotaltracker.com/n/projects/2496106)
-- [Matriz de avaliação de valor](https://github.com/irisviana/Da_Roca/blob/main/artefatos/Matriz-DaRoca.png)
-- [Modelo ER](https://github.com/irisviana/Da_Roca/blob/main/artefatos/MER-DaRoca.pdf)
-- [Diagrama de Implantação](https://github.com/irisviana/Da_Roca/blob/main/artefatos/DiagramaImplantacao%20-%20DaRoca.pdf)
-- [Diagrama de Classes](https://github.com/irisviana/Da_Roca/blob/main/artefatos/DiagramaClasses%20-%20DaRoca.pdf)
-- [Tabela de Riscos](https://github.com/irisviana/Da_Roca/blob/main/artefatos/TabelaRiscos%20-%20DaRoca.pdf)
-- [Métricas de Produtividade](https://github.com/irisviana/Da_Roca/blob/main/artefatos/Metricas%20(Apresentacao)%20-%20DaRoca.pdf)
-
+- Testes de aceitação e protótipos
+  - [User stories e testes de aceitação (PivotalTracker)](https://www.pivotaltracker.com/n/projects/2496106)
+- Riscos e Métricas 
+  - [Matriz de avaliação de valor](https://github.com/irisviana/Da_Roca/blob/main/artefatos/Matriz-DaRoca.png)
+  - [Tabela de Riscos](https://github.com/irisviana/Da_Roca/blob/main/artefatos/TabelaRiscos%20-%20DaRoca.pdf)
+  - [Métricas de Produtividade](https://github.com/irisviana/Da_Roca/blob/main/artefatos/Metricas%20(Apresentacao)%20-%20DaRoca.pdf)
+## Apresentação do projeto
+- Planejamento
+  - [Pitch (Vídeo)](https://youtu.be/dcxG6LcC0sg)
+  - [Canvas (Vídeo)](https://youtu.be/uRG62KrLqtY)
+  - [Matriz de avaliação de valor (Vídeo)](https://youtu.be/_WP1t1GGALA)
+- Arquitetura
+  - [Modelo ER (Vídeo)](https://youtu.be/wqRGq9C0-x0)
+  - [Diagrama de Implantação (Vídeo)](https://youtu.be/z83ZeOPRal4)
+  - [Diagrama de Classes (Vídeo)](https://youtu.be/zAi-v-TOa2A)
+- Testes de aceitação e protótipos
+  - [User stories e testes de aceitação (Vídeo)](https://youtu.be/pqtnM17ys8s)
+  - [Protótipos (Vídeo)](https://youtu.be/ruBM-W7_bNA)
+- Métricas e Ricos
+  - [Tabela de Riscos (Vídeo)](https://youtu.be/L5NBfL4TJ2Q)
+  - [Métricas de Produtividade (Vídeo)](https://youtu.be/JtN0vMEuwNY)
 ## Equipe
 - [Amanda Colatino](https://github.com/amandacl)
 - [Íris Viana](https://github.com/irisviana)
