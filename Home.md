@@ -25,6 +25,9 @@ por produtos, realizar a compra e aguardar receber sem sair de casa.
   - [Matriz de avaliação de valor](https://github.com/irisviana/Da_Roca/blob/main/artefatos/Matriz-DaRoca.png)
   - [Tabela de Riscos](https://github.com/irisviana/Da_Roca/blob/main/artefatos/TabelaRiscos%20-%20DaRoca.pdf)
   - [Métricas de Produtividade](https://github.com/irisviana/Da_Roca/blob/main/artefatos/Metricas%20(Apresentacao)%20-%20DaRoca.pdf)
+- Testes de usabilidade
+  - [Planilha de problemas encontrados](https://github.com/irisviana/Da_Roca/blob/main/artefatos/DaRoca-Teste-Usabilidade.xlsx)
+  - [Documento de testes de usabilidade](https://github.com/irisviana/Da_Roca/blob/main/artefatos/DaRoca-Teste-Usabilidade-Documento.pdf)
 ## Apresentação do projeto
 - Planejamento
   - [Pitch (Vídeo)](https://youtu.be/dcxG6LcC0sg)
